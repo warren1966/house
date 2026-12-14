@@ -1,0 +1,11 @@
+name convert aab to apk
+on workflow_dispatch:
+jobs:
+  convert:
+    runs on ubuntu' latest
+        steps:
+              -name:checkout
+                      uses: actions/checkout@v4
+                            -name convert bundle to apk
+                                    run:|
+                                              bundle tool build apks--bundle*.aab --output=apk
